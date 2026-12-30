@@ -119,3 +119,10 @@ config.example.yaml  annotated template — copy to config.yaml (gitignored)
 requirements.txt     python dependencies
 systemd/             user units: pipeline timer/path-watcher + sync timer
 ```
+
+# Future Directions
+
+- **Speaker Identification**: Identify speakers in transcripts and retain speaker attribution in discussion and action items.
+- **Notion Setup**: Export or automate minutes to Markdown/PDF and integrate with Notion.
+- **Multi-User Support**: Support separate calendars, recording inboxes, credentials, and processing state per user while allowing shared Google Docs; route meetings by calendar owner, keep each user's recordings private, and preserve shared-team rosters and doc permissions.
+- **Meeting Naming**: Replace filename timestamp matching with explicit meeting metadata or identifiers from calendar events and recording uploads.
