@@ -1,0 +1,38 @@
+# secrets — never commit these
+config.yaml
+service-account.json
+*.pem
+*.key
+.env
+.env.*
+credentials*.json
+
+# runtime state and logs
+processed.json
+mom.log
+launchd.log
+.lock
+*.error
+*.log
+*.zip
+*.tar
+*.tar.gz
+
+# environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.DS_Store
+
+# personal notes and local documents
+mom_pipeline_setup.md
+NIDAR MoMs.md
+
+# recordings, in case folders end up inside the repo
+*.m4a
+*.mp3
+*.wav
+*.mp4
